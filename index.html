@@ -1,0 +1,32 @@
+>
+<body>
+
+<h1>Will you be my Valentine? 💖</h1>
+
+<div id="buttons">
+  <button id="yesBtn">Yes</button>
+  <button id="noBtn">No</button>
+</div>
+
+<div id="gifContainer">
+  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Cheerful GIF" width="300">
+</div>
+
+<script>
+  // Yes button click → show cheerful GIF
+  document.getElementById("yesBtn").addEventListener("click", function() {
+    const gif = document.getElementById("gifContainer");
+    gif.style.display = "block";
+  });
+
+  // No button hover → move randomly (shy behavior)
+  const noBtn = document.getElementById("noBtn");
+  noBtn.addEventListener("mouseover", function() {
+    const x = Math.floor(Math.random() * 200) - 100;
+    const y = Math.floor(Math.random() * 50) - 25;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+  });
+</script>
+
+</body>
+</html>
